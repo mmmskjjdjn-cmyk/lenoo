@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>إلى لينو 💋</title>
+<meta name="claude:search" content="An Arabic love story page styled as a dawn sky. Scrolling turns night into sunrise past a live time counter, tappable reasons and a final question.">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:#0b1030;color:#fff;font:1.25rem/2 Tajawal,sans-serif;text-align:center;overflow-x:hidden}
+.sky{position:fixed;inset:0;z-index:-2;background:linear-gradient(#0b1030,#2a2160 60%,#6b3a78)}
+#dawn{background:linear-gradient(#4b4a8f,#d96c8c 55%,#ffb37a);opacity:0}
+#sun{position:fixed;z-index:-1;left:50%;bottom:-130px;width:260px;height:260px;margin-left:-130px;border-radius:50%;background:radial-gradient(#fffbe8,#ffd08a 45%,#ff8f7000 70%)}
+section{min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.2rem;padding:2rem;max-width:420px;margin:auto}
+section>*{transition:opacity 1.1s,transform 1.1s cubic-bezier(.2,.8,.2,1);text-shadow:0 2px 12px #0006}
+section:not(.in)>*{opacity:0;transform:translateY(34px)}
+section>:nth-child(2){transition-delay:.15s}section>:nth-child(n+3){transition-delay:.3s}
+h1,h2{font-family:'Reem Kufi',sans-serif;margin:0;line-height:1.6}
+h1{font-size:4.5rem}h2{font-size:2.2rem}p{margin:0}
+a,button{font:700 1.2rem Tajawal,sans-serif;color:#fff;background:#ffffff1f;border:0;border-radius:99px;padding:.7rem 1.8rem;text-decoration:none;cursor:pointer;backdrop-filter:blur(10px);transition:transform .35s,background .35s,color .35s}
+button:active,a:active{transform:scale(.96)}
+.big{font:600 5rem 'Reem Kufi',sans-serif;direction:ltr;line-height:1.3}
+#t{display:flex;gap:1.1rem}#t b{display:block;font-size:2.4rem;font-variant-numeric:tabular-nums}
+.r{width:100%}.r.on{background:#fff;color:#7a2d5c;text-shadow:none}
+.f{position:fixed;bottom:-2rem;pointer-events:none;animation:up 5s ease-out forwards}
+@keyframes up{to{transform:translateY(-110vh);opacity:0}}
+svg{overflow:visible;filter:drop-shadow(0 0 14px #ffd08a)}
+svg text{font:600 80px 'Reem Kufi',sans-serif;fill:transparent;stroke:#ffe3b0;stroke-width:1.4;stroke-dasharray:600;stroke-dashoffset:600;animation:write 3.5s ease-in-out forwards,fill 1.2s 3s forwards}
+svg path{fill:none;stroke:#ff9fbd;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:500;stroke-dashoffset:500;animation:write 2s 3.6s forwards}
+@keyframes write{to{stroke-dashoffset:0}}
+@keyframes fill{to{fill:#ffe3b0}}
+#hero>:nth-child(n+3){transition-delay:4s}
+@media (prefers-reduced-motion:reduce){svg text{fill:#ffe3b0;stroke-dashoffset:0}svg path{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.f{display:none}}
+</style>
+</head>
+<body>
+<div class="sky"></div><div class="sky" id="dawn"></div><div id="sun"></div>
+<section id="hero"><p>وصلتج رسالة من شخص كلبه إلج</p>
+<svg viewBox="0 0 300 150" width="100%" role="img" aria-label="من حسو"><text x="150" y="102" text-anchor="middle" direction="rtl">من حسّو</text><path d="M55 130Q110 148 150 130c-18-22-40 4 0 18 40-14 18-40 0-18q40 18 95 0"/></svg>
+<p>حسن… اللي من 4:50 الفجر وهو مو على بعضه</p><h1>إلى لينو</h1><a href="#start">اسحبي ويايه ↓</a></section>
+<section id="start"><div class="big">4:50</div><h2>فجر 2026/12/27</h2><p>الدنيا كلها نايمة، وأني لكيت صباحي.<br>أول مرة حجينا.</p></section>
+<section><h2>ومن ذيج اللحظة</h2><div id="t"></div><p>وكل ثانية أحبج أكثر</p></section>
+<section><h2>ليش أحبج؟</h2>
+<button class="r" data-t="صوتج يهدي كلبي 🎧">دوسي هنا</button>
+<button class="r" data-t="ضحكتج تسوى الدنيا 😍">وهنا</button>
+<button class="r" data-t="ويايج أنسى تعبي 🫂">وهنا هم</button>
+<button class="r" data-t="ولأنج لينو، وهاي تكفي 💋">وآخر وحدة</button></section>
+<section><h2>وعد مني</h2><p>أسندج بالزعل قبل الرضا،<br>وأسمعج حتى لو سكتّي،<br>وأختارج كل يوم من جديد.</p></section>
+<section><h2 id="q">تبقين ويايه؟</h2><button id="yes">إي أكيد 💍</button><button id="no">لا 🙄</button></section>
+<script>
+const $=i=>document.getElementById(i);
+function sky(){const p=scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight);$('dawn').style.opacity=p;$('sun').style.transform='translateY('+(-p*170)+'px) scale('+(.6+p)+')'}
+addEventListener('scroll',sky,{passive:true});sky();
+const io=new IntersectionObserver(a=>a.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.3});
+document.querySelectorAll('section').forEach(s=>io.observe(s));
+const start=new Date('2026-12-27T04:50:00+03:00');
+function tick(){let x=Math.max(0,Math.floor((Date.now()-start)/1000));$('t').innerHTML=[['يوم',86400],['ساعة',3600],['دقيقة',60],['ثانية',1]].map(([n,v])=>{const k=Math.floor(x/v);x%=v;return '<div><b>'+k+'</b>'+n+'</div>'}).join('')}
+tick();setInterval(tick,1000);
+document.querySelectorAll('.r').forEach(b=>b.onclick=()=>{b.textContent=b.dataset.t;b.classList.add('on')});
+let n=0;$('no').onclick=()=>{$('no').style.transform='translate('+(Math.random()*180-90)+'px,'+(Math.random()*80)+'px)';if(++n>3)$('no').hidden=true};
+$('yes').onclick=()=>{$('q').textContent='احبج يا بعد روحي انتي لينو 💋🫠🫂';$('no').hidden=true;for(let i=0;i<60;i++)setTimeout(()=>{const s=document.createElement('i');s.className='f';s.textContent=['🤍','💗','🌸','✨'][i%4];s.style.left=Math.random()*94+'vw';document.body.appendChild(s);setTimeout(()=>s.remove(),5200)},i*70)};
+</script>
+</body>
+</html>
